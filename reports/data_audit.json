@@ -1,0 +1,292 @@
+{
+  "source_file": "malicious_phish.csv",
+  "sha256": "d83ce942075dd63ed4d11560cfdcd9d512caa3d680e292f22cab484e8f074d01",
+  "raw_rows": 651191,
+  "raw_label_counts": {
+    "benign": {
+      "count": 428103,
+      "share": 0.6574
+    },
+    "defacement": {
+      "count": 96457,
+      "share": 0.1481
+    },
+    "phishing": {
+      "count": 94111,
+      "share": 0.1445
+    },
+    "malware": {
+      "count": 32520,
+      "share": 0.0499
+    }
+  },
+  "missing_expected_classes": [],
+  "unexpected_labels": [],
+  "empty_urls": 0,
+  "exact_duplicate_rows": 10066,
+  "raw_urls_with_conflicting_labels": 6,
+  "canonical_duplicate_rows": 13263,
+  "canonical_urls_with_conflicting_labels": 4044,
+  "conflict_examples": {
+    "0000502.rcomhost.com/secure-listings-redirect/products/ebaymotors/pages/SignIn.php?co_partnerId=2&siteid=0&UsingSSL=1": [
+      "benign",
+      "phishing"
+    ],
+    "000067d.rcomhost.com/ssl/dk/sesion/confirm/ID/4571198436529353953/DANSKEBANK-DK/FRAUD/MEMBER-ID/4571254039859439/": [
+      "benign",
+      "phishing"
+    ],
+    "001234134091.host56.com/9831234193133134/": [
+      "benign",
+      "phishing"
+    ],
+    "0576tz.com/js/?app=com-d3&amp;us.battle.net/login/en/?ref=xxhxsqbus.battle.net/d3/en/index": [
+      "benign",
+      "phishing"
+    ],
+    "0576tz.com/js/?ref=xxhxsqbus.battle.net/d3/en/index": [
+      "benign",
+      "phishing"
+    ],
+    "0576tz.com/js/?us.battle.net/login/en/?ref=xxhxsqbus.battle.net/d3/en/index&app=com-d3": [
+      "benign",
+      "phishing"
+    ],
+    "0757yc.com/login.htm?runescape.com/m=weblogin/loginform.html": [
+      "benign",
+      "phishing"
+    ],
+    "0rkut-s3x-ch4t01.blogspot.com": [
+      "benign",
+      "phishing"
+    ],
+    "0rkut-s3x-ch4t02.blogspot.com": [
+      "benign",
+      "phishing"
+    ],
+    "0rkut-s3x-ch4t03.blogspot.com": [
+      "benign",
+      "phishing"
+    ],
+    "0rkut-s3x-ch4t04.blogspot.com": [
+      "benign",
+      "phishing"
+    ],
+    "1000credi.cabanova.fr/page2.html": [
+      "benign",
+      "phishing"
+    ],
+    "1004bang.net/boardshop/data/theme/index/index.html": [
+      "benign",
+      "phishing"
+    ],
+    "100magow-gratos.cabanova.fr/page2.html": [
+      "benign",
+      "phishing"
+    ],
+    "1093403a744731a49a51fc26625add24.domeniu.com/us/?token=1093403a744731a49a51fc26625add24": [
+      "benign",
+      "phishing"
+    ]
+  },
+  "format_profile_by_class": {
+    "benign": {
+      "had_scheme": 0.0826,
+      "had_www": 0.0309,
+      "had_userinfo": 0.0,
+      "had_port": 0.0003,
+      "had_fragment": 0.0002,
+      "is_ip_host": 0.0001,
+      "is_punycode": 0.0001,
+      "has_non_ascii": 0.0167,
+      "parse_error": 0.0,
+      "share_percent_encoded": 0.0458,
+      "median_raw_length": 46
+    },
+    "defacement": {
+      "had_scheme": 1.0,
+      "had_www": 0.698,
+      "had_userinfo": 0.0,
+      "had_port": 0.0,
+      "had_fragment": 0.0,
+      "is_ip_host": 0.0,
+      "is_punycode": 0.0,
+      "has_non_ascii": 0.006,
+      "parse_error": 0.0,
+      "share_percent_encoded": 0.0129,
+      "median_raw_length": 81
+    },
+    "malware": {
+      "had_scheme": 0.9628,
+      "had_www": 0.093,
+      "had_userinfo": 0.0001,
+      "had_port": 0.1514,
+      "had_fragment": 0.0,
+      "is_ip_host": 0.3619,
+      "is_punycode": 0.0002,
+      "has_non_ascii": 0.1312,
+      "parse_error": 0.0,
+      "share_percent_encoded": 0.1459,
+      "median_raw_length": 49
+    },
+    "phishing": {
+      "had_scheme": 0.2641,
+      "had_www": 0.3875,
+      "had_userinfo": 0.0001,
+      "had_port": 0.0008,
+      "had_fragment": 0.0038,
+      "is_ip_host": 0.0035,
+      "is_punycode": 0.0009,
+      "has_non_ascii": 0.0017,
+      "parse_error": 0.0002,
+      "share_percent_encoded": 0.0137,
+      "median_raw_length": 35
+    }
+  },
+  "domain_concentration_by_class": {
+    "benign": {
+      "unique_domains": 105036,
+      "top_domains": {
+        "wikipedia.org": 12876,
+        "youtube.com": 8626,
+        "facebook.com": 8321,
+        "blogspot.com": 7811,
+        "yahoo.com": 5121,
+        "linkedin.com": 5021,
+        "amazon.com": 4722,
+        "imdb.com": 3470,
+        "myspace.com": 3014,
+        "mylife.com": 2822
+      },
+      "top10_share": 0.1444
+    },
+    "defacement": {
+      "unique_domains": 2122,
+      "top_domains": {
+        "allaroundrental.com": 265,
+        "bruynzeelmultipanel.be": 222,
+        "ninopizzaria.com.br": 209,
+        "tandemimmobilier.fr": 191,
+        "zibae.ir": 188,
+        "holidayclub-mtb.com": 108,
+        "zjtfjt.com": 102,
+        "niobestudio.com": 102,
+        "enprofil.nl": 102,
+        "klavierhaus-alber.de": 102
+      },
+      "top10_share": 0.0165
+    },
+    "malware": {
+      "unique_domains": 7065,
+      "top_domains": {
+        "9779.info": 3984,
+        "mixh.jp": 2881,
+        "apbfiber.com": 1147,
+        "pastebin.com": 987,
+        "toulousa.com": 501,
+        "grasslandhotel.com.vn": 354,
+        "hotlinegsm.com": 349,
+        "3cf.ru": 295,
+        "chinesevie.com": 290,
+        "live.com": 289
+      },
+      "top10_share": 0.3406
+    },
+    "phishing": {
+      "unique_domains": 45644,
+      "top_domains": {
+        "ietf.org": 3212,
+        "angelfire.com": 1306,
+        "000webhostapp.com": 1193,
+        "pastehtml.com": 944,
+        "tripod.com": 871,
+        "sourceforge.net": 713,
+        "google.com": 710,
+        "yahoo.com": 686,
+        "wikipedia.org": 550,
+        "blogspot.com": 450
+      },
+      "top10_share": 0.113
+    }
+  },
+  "domains_spanning_multiple_classes": 4267,
+  "dropped_schemeless_phishing": 69208,
+  "clean_rows": 560632,
+  "clean_label_counts": {
+    "benign": {
+      "count": 423020,
+      "share": 0.7545
+    },
+    "defacement": {
+      "count": 95304,
+      "share": 0.17
+    },
+    "malware": {
+      "count": 22787,
+      "share": 0.0406
+    },
+    "phishing": {
+      "count": 19521,
+      "share": 0.0348
+    }
+  },
+  "split_group_label_counts": {
+    "test": {
+      "benign": {
+        "count": 63935,
+        "share": 0.7454
+      },
+      "defacement": {
+        "count": 14394,
+        "share": 0.1678
+      },
+      "malware": {
+        "count": 4349,
+        "share": 0.0507
+      },
+      "phishing": {
+        "count": 3089,
+        "share": 0.036
+      }
+    },
+    "train": {
+      "benign": {
+        "count": 309437,
+        "share": 0.7655
+      },
+      "defacement": {
+        "count": 66876,
+        "share": 0.1654
+      },
+      "malware": {
+        "count": 14258,
+        "share": 0.0353
+      },
+      "phishing": {
+        "count": 13645,
+        "share": 0.0338
+      }
+    },
+    "val": {
+      "benign": {
+        "count": 49648,
+        "share": 0.7027
+      },
+      "defacement": {
+        "count": 14034,
+        "share": 0.1986
+      },
+      "malware": {
+        "count": 4180,
+        "share": 0.0592
+      },
+      "phishing": {
+        "count": 2787,
+        "share": 0.0394
+      }
+    }
+  },
+  "domains_in_multiple_group_splits": 0,
+  "random_split_test_rows_with_domain_seen_in_train": 0.8254,
+  "runtime_seconds": 11.5
+}

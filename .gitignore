@@ -1,0 +1,28 @@
+# Environments and secrets
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data is not committed: the README documents where to get it and its SHA-256
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Spark scratch
+spark-warehouse/
+metastore_db/
+derby.log
+
+.DS_Store
+
+# App state
+data/history.db
+models/experiments/
+
+# Local-only outputs (absolute paths / raw dataset rows)
+reports/train_run.log
+reports/label_review_sample.csv

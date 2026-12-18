@@ -1,0 +1,32 @@
+# Python 3.11 recommended (PySpark 3.5 and SHAP are both well supported on it).
+# macOS: LightGBM also needs OpenMP ->  brew install libomp
+# PySpark needs a Java runtime    ->  brew install openjdk@17
+
+# Data
+pandas>=2.2,<3
+numpy>=1.26,<2.1
+pyarrow>=15
+tldextract>=5.1          # registered-domain extraction (uses its bundled suffix list, no network)
+
+# Distributed feature engineering
+pyspark==3.5.3
+
+# Modelling
+scikit-learn>=1.4
+lightgbm>=4.3
+optuna>=3.6
+
+# Explainability
+shap>=0.45
+matplotlib>=3.8
+
+# LLM explanation layer
+anthropic>=0.40
+python-dotenv>=1.0
+
+# App
+streamlit>=1.38
+
+# Dev
+pytest>=8
+jupyter>=1.0

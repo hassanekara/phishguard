@@ -1,0 +1,237 @@
+{
+  "n_seeds": 7438,
+  "n_adversarial_urls": 34447,
+  "clean_detection_rate": {
+    "phishing": 0.6206,
+    "malware": 0.6664
+  },
+  "per_attack": {
+    "param_padding": {
+      "applicable": 7438,
+      "phishing": {
+        "applicable": 3089,
+        "detected_before": 0.6206,
+        "detected_after": 0.833,
+        "evasion_rate": 0.0146,
+        "evasions": 28
+      },
+      "malware": {
+        "applicable": 4349,
+        "detected_before": 0.6664,
+        "detected_after": 0.6716,
+        "evasion_rate": 0.0428,
+        "evasions": 124
+      }
+    },
+    "percent_encode": {
+      "applicable": 6929,
+      "phishing": {
+        "applicable": 2810,
+        "detected_before": 0.6399,
+        "detected_after": 0.7043,
+        "evasion_rate": 0.0356,
+        "evasions": 64
+      },
+      "malware": {
+        "applicable": 4119,
+        "detected_before": 0.68,
+        "detected_after": 0.6312,
+        "evasion_rate": 0.0771,
+        "evasions": 216
+      }
+    },
+    "userinfo_prefix": {
+      "applicable": 7437,
+      "phishing": {
+        "applicable": 3089,
+        "detected_before": 0.6206,
+        "detected_after": 0.6206,
+        "evasion_rate": 0.0,
+        "evasions": 0
+      },
+      "malware": {
+        "applicable": 4348,
+        "detected_before": 0.6665,
+        "detected_after": 0.6665,
+        "evasion_rate": 0.0,
+        "evasions": 0
+      }
+    },
+    "subdomain_to_path": {
+      "applicable": 1580,
+      "phishing": {
+        "applicable": 1040,
+        "detected_before": 0.5106,
+        "detected_after": 0.3894,
+        "evasion_rate": 0.3616,
+        "evasions": 192
+      },
+      "malware": {
+        "applicable": 540,
+        "detected_before": 0.6,
+        "detected_after": 0.2259,
+        "evasion_rate": 0.6667,
+        "evasions": 216
+      }
+    },
+    "compound": {
+      "applicable": 5624,
+      "phishing": {
+        "applicable": 2513,
+        "detected_before": 0.6761,
+        "detected_after": 0.7493,
+        "evasion_rate": 0.1519,
+        "evasions": 258
+      },
+      "malware": {
+        "applicable": 3111,
+        "detected_before": 0.8942,
+        "detected_after": 0.5156,
+        "evasion_rate": 0.4407,
+        "evasions": 1226
+      }
+    },
+    "tld_swap": {
+      "applicable": 2010,
+      "phishing": {
+        "applicable": 1262,
+        "detected_before": 0.7274,
+        "detected_after": 0.5254,
+        "evasion_rate": 0.3203,
+        "evasions": 294
+      },
+      "malware": {
+        "applicable": 748,
+        "detected_before": 0.8356,
+        "detected_after": 0.262,
+        "evasion_rate": 0.688,
+        "evasions": 430
+      }
+    },
+    "homoglyph_keywords": {
+      "applicable": 1274,
+      "phishing": {
+        "applicable": 1168,
+        "detected_before": 0.869,
+        "detected_after": 0.9606,
+        "evasion_rate": 0.0118,
+        "evasions": 12
+      },
+      "malware": {
+        "applicable": 106,
+        "detected_before": 0.934,
+        "detected_after": 0.9623,
+        "evasion_rate": 0.0,
+        "evasions": 0
+      }
+    },
+    "drop_extension": {
+      "applicable": 311,
+      "phishing": {
+        "applicable": 1,
+        "detected_before": 1.0,
+        "detected_after": 0.0,
+        "evasion_rate": 1.0,
+        "evasions": 1
+      },
+      "malware": {
+        "applicable": 310,
+        "detected_before": 1.0,
+        "detected_after": 0.6194,
+        "evasion_rate": 0.3806,
+        "evasions": 118
+      }
+    },
+    "ip_to_domain": {
+      "applicable": 1844,
+      "phishing": {
+        "applicable": 64,
+        "detected_before": 1.0,
+        "detected_after": 0.4844,
+        "evasion_rate": 0.5156,
+        "evasions": 33
+      },
+      "malware": {
+        "applicable": 1780,
+        "detected_before": 1.0,
+        "detected_after": 0.8747,
+        "evasion_rate": 0.1253,
+        "evasions": 223
+      }
+    }
+  },
+  "best_of": {
+    "phishing": 0.3088,
+    "malware": 0.5721
+  },
+  "ablation_percent_encode_without_decoding": {
+    "evasion_rate_with_decoding": 0.0609,
+    "evasion_rate_without_decoding": 0.294
+  },
+  "benign_false_positive_rate": {
+    "clean": 0.073,
+    "param_padding": 0.165,
+    "percent_encode": 0.0745,
+    "tld_swap": 0.0695,
+    "subdomain_to_path": 0.0754
+  },
+  "vulnerable_features": {
+    "tld_swap": {
+      "tld_length": 0.552,
+      "suspicious_tld": 0.531,
+      "longest_host_label": 0.224,
+      "host_length": 0.087,
+      "host_entropy": 0.038
+    },
+    "compound": {
+      "tld_length": 0.924,
+      "suspicious_tld": 0.264,
+      "is_ip_host": 0.242,
+      "longest_host_label": 0.152,
+      "n_special_chars": 0.151
+    },
+    "subdomain_to_path": {
+      "path_length": 0.182,
+      "longest_host_label": 0.159,
+      "host_length": 0.119,
+      "n_digits": 0.09,
+      "digit_ratio": 0.06
+    },
+    "percent_encode": {
+      "decode_rounds": 0.308,
+      "path_length": 0.05,
+      "n_slashes": 0.038,
+      "n_query_params": 0.036,
+      "n_path_segments": 0.033
+    },
+    "param_padding": {
+      "n_special_chars": 0.159,
+      "n_underscores": 0.159,
+      "has_php": 0.104,
+      "url_entropy": 0.103,
+      "n_dots": 0.032
+    },
+    "homoglyph_keywords": {
+      "n_suspicious_keywords_norm": 0.272,
+      "brand_outside_domain_norm": 0.049,
+      "n_dots": 0.036,
+      "n_hyphens": 0.022,
+      "path_length": 0.016
+    },
+    "drop_extension": {
+      "has_executable_ext": 3.014,
+      "has_php": 0.07,
+      "n_equals": 0.037,
+      "n_query_params": 0.029,
+      "n_special_chars": 0.023
+    },
+    "ip_to_domain": {
+      "is_ip_host": 2.441,
+      "tld_length": 1.964,
+      "host_n_digits": 0.719,
+      "digit_ratio": 0.032,
+      "n_dots": 0.032
+    }
+  },
+  "runtime_seconds": 30.3
+}

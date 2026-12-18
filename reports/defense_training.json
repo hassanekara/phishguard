@@ -1,0 +1,106 @@
+{
+  "training_attacks": [
+    "param_padding",
+    "subdomain_to_path",
+    "drop_extension",
+    "ip_to_domain",
+    "homoglyph_keywords"
+  ],
+  "held_out_attacks": [
+    "tld_swap"
+  ],
+  "augmented_rows": {
+    "drop_extension": {
+      "benign": 0,
+      "malware": 719,
+      "phishing": 3
+    },
+    "homoglyph_keywords": {
+      "benign": 1172,
+      "malware": 120,
+      "phishing": 2351
+    },
+    "ip_to_domain": {
+      "benign": 1,
+      "malware": 3667,
+      "phishing": 92
+    },
+    "param_padding": {
+      "benign": 27376,
+      "malware": 6614,
+      "phishing": 9133
+    },
+    "subdomain_to_path": {
+      "benign": 2658,
+      "malware": 387,
+      "phishing": 1702
+    }
+  },
+  "augmented_total": 55995,
+  "threshold": {
+    "defended": {
+      "phishing_threshold": 0.38,
+      "val_phishing_f1": 0.4128
+    },
+    "base": {
+      "phishing_threshold": 0.5,
+      "val_phishing_f1": 0.4243
+    }
+  },
+  "defended_val_argmax": {
+    "accuracy": 0.8643,
+    "macro_f1": 0.7595,
+    "per_class": {
+      "benign": {
+        "precision": 0.9161,
+        "recall": 0.8977,
+        "f1": 0.9068,
+        "support": 49648
+      },
+      "phishing": {
+        "precision": 0.3216,
+        "recall": 0.5515,
+        "f1": 0.4063,
+        "support": 2787
+      },
+      "malware": {
+        "precision": 0.8857,
+        "recall": 0.9103,
+        "f1": 0.8978,
+        "support": 4180
+      },
+      "defacement": {
+        "precision": 0.8627,
+        "recall": 0.7946,
+        "f1": 0.8273,
+        "support": 14034
+      }
+    },
+    "confusion_matrix": [
+      [
+        44569,
+        2970,
+        429,
+        1680
+      ],
+      [
+        1139,
+        1537,
+        36,
+        75
+      ],
+      [
+        302,
+        54,
+        3805,
+        19
+      ],
+      [
+        2639,
+        218,
+        26,
+        11151
+      ]
+    ]
+  }
+}

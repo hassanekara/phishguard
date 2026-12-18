@@ -1,0 +1,200 @@
+{
+  "model": {
+    "accuracy": 0.8863,
+    "macro_f1": 0.7208,
+    "per_class": {
+      "benign": {
+        "precision": 0.9042,
+        "recall": 0.9545,
+        "f1": 0.9287,
+        "support": 63935
+      },
+      "phishing": {
+        "precision": 0.4581,
+        "recall": 0.4872,
+        "f1": 0.4722,
+        "support": 3089
+      },
+      "malware": {
+        "precision": 0.9597,
+        "recall": 0.4868,
+        "f1": 0.6459,
+        "support": 4349
+      },
+      "defacement": {
+        "precision": 0.8889,
+        "recall": 0.7898,
+        "f1": 0.8364,
+        "support": 14394
+      }
+    },
+    "confusion_matrix": [
+      [
+        61024,
+        1595,
+        55,
+        1261
+      ],
+      [
+        1479,
+        1505,
+        27,
+        78
+      ],
+      [
+        2074,
+        76,
+        2117,
+        82
+      ],
+      [
+        2910,
+        109,
+        7,
+        11368
+      ]
+    ]
+  },
+  "model_ci": {
+    "macro_f1_95ci": [
+      0.7153,
+      0.7258
+    ],
+    "benign_f1_95ci": [
+      0.9273,
+      0.9302
+    ],
+    "phishing_f1_95ci": [
+      0.456,
+      0.4867
+    ],
+    "malware_f1_95ci": [
+      0.6324,
+      0.6584
+    ],
+    "defacement_f1_95ci": [
+      0.8319,
+      0.8412
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.7137,
+    "macro_f1": 0.5917,
+    "per_class": {
+      "benign": {
+        "precision": 0.9319,
+        "recall": 0.7082,
+        "f1": 0.8048,
+        "support": 63935
+      },
+      "phishing": {
+        "precision": 0.129,
+        "recall": 0.6669,
+        "f1": 0.2161,
+        "support": 3089
+      },
+      "malware": {
+        "precision": 0.7254,
+        "recall": 0.5679,
+        "f1": 0.6371,
+        "support": 4349
+      },
+      "defacement": {
+        "precision": 0.6407,
+        "recall": 0.7926,
+        "f1": 0.7086,
+        "support": 14394
+      }
+    },
+    "confusion_matrix": [
+      [
+        45276,
+        12044,
+        536,
+        6079
+      ],
+      [
+        724,
+        2060,
+        101,
+        204
+      ],
+      [
+        619,
+        1146,
+        2470,
+        114
+      ],
+      [
+        1964,
+        723,
+        298,
+        11409
+      ]
+    ]
+  },
+  "speed": {
+    "batch_rows": 85767,
+    "batch_predict_seconds": 0.677,
+    "batch_urls_per_second": 126647,
+    "single_url_samples": 300,
+    "single_url_latency_ms_median": 16.97,
+    "single_url_latency_ms_p95": 49.23
+  },
+  "random_split_model": {
+    "accuracy": 0.9594,
+    "macro_f1": 0.8896,
+    "per_class": {
+      "benign": {
+        "precision": 0.9719,
+        "recall": 0.9762,
+        "f1": 0.974,
+        "support": 63325
+      },
+      "phishing": {
+        "precision": 0.7435,
+        "recall": 0.6341,
+        "f1": 0.6844,
+        "support": 2894
+      },
+      "malware": {
+        "precision": 0.9718,
+        "recall": 0.9325,
+        "f1": 0.9517,
+        "support": 3361
+      },
+      "defacement": {
+        "precision": 0.9394,
+        "recall": 0.9574,
+        "f1": 0.9483,
+        "support": 14548
+      }
+    },
+    "confusion_matrix": [
+      [
+        61819,
+        601,
+        69,
+        836
+      ],
+      [
+        985,
+        1835,
+        20,
+        54
+      ],
+      [
+        197,
+        22,
+        3134,
+        8
+      ],
+      [
+        608,
+        10,
+        2,
+        13928
+      ]
+    ]
+  }
+}

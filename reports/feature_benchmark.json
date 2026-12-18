@@ -1,0 +1,14 @@
+{
+  "rows": 560632,
+  "n_features": 44,
+  "pandas_seconds": 17.81,
+  "pandas_urls_per_second": 31487,
+  "spark_cores": 10,
+  "spark_partitions": 20,
+  "spark_seconds": 9.38,
+  "spark_urls_per_second": 59796,
+  "spark_session_startup_seconds": 1.44,
+  "machine": "Apple M4, 10 cores, 16 GB RAM",
+  "same_row_ids": true,
+  "max_abs_feature_difference": 0.0
+}
